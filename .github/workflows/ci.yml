@@ -74,7 +74,9 @@ jobs:
 
       - uses: Swatinem/rust-cache@v2
         with:
-          workspaces: contracts
+          workspaces: |
+            contracts
+            contracts/accounts
 
       - run: make test-contracts
 

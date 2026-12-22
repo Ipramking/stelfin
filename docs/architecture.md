@@ -72,7 +72,7 @@ Package layout:
 | `ledger/`, `ledger/store/` | the double-entry engine, migrations, and every org-scoped query in the system |
 | `settlement/` | transaction construction, description, submission — classic and Soroban |
 | `ingestion/` | Horizon and Soroban event ingestion |
-| `contracts/` | the Rust Soroban workspace (`dao-treasury`, `connector-registry`) and deployment metadata |
+| `contracts/` | the Rust Soroban workspace (`dao-treasury`, `connector-registry`) and deployment metadata; `contracts/accounts/` is a separate workspace for the smart-account spike, not deployed |
 | `contracts/treasuryabi` | Go ABI encoding/decoding for the Soroban treasury contract |
 | `web/` | the static pages that verify and sign |
 | `marketing/` | the public site (a separate Next.js module) |
